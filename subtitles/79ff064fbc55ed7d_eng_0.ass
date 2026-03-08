@@ -1,0 +1,325 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 720
+PlayResY: 576
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,38,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:27.05,0:01:28.57,Default,,0,0,0,,In our last episode:
+Dialogue: 0,0:01:28.65,0:01:32.65,Default,,0,0,0,,Bloom and the others were saved\Nby a mysterious winged Paladin
+Dialogue: 0,0:01:32.73,0:01:35.21,Default,,0,0,0,,who defeated the Trix\Nwith his magic.
+Dialogue: 0,0:01:35.29,0:01:37.41,Default,,0,0,0,,The Pixies are saved
+Dialogue: 0,0:01:37.49,0:01:40.41,Default,,0,0,0,,but Brandon has been captured\Nby the Downland Princess,
+Dialogue: 0,0:01:40.49,0:01:43.05,Default,,0,0,0,,who plans to marry him.
+Dialogue: 0,0:02:03.77,0:02:05.65,Default,,0,0,0,,Stella, I'm worried\Nabout Brandon too.
+Dialogue: 0,0:02:05.73,0:02:08.53,Default,,0,0,0,,But marching blindly into the dark\Nisn't gonna help anything,
+Dialogue: 0,0:02:08.61,0:02:10.01,Default,,0,0,0,,you know.
+Dialogue: 0,0:02:11.61,0:02:13.17,Default,,0,0,0,,Why did Brandon agree to
+Dialogue: 0,0:02:13.25,0:02:15.77,Default,,0,0,0,,marry that monster princess\Nin the first place?
+Dialogue: 0,0:02:15.85,0:02:19.57,Default,,0,0,0,,They're from two different worlds.\NIt's forbidden love!
+Dialogue: 0,0:02:19.65,0:02:21.85,Default,,0,0,0,,Forbidden, yeah right!
+Dialogue: 0,0:02:22.93,0:02:26.53,Default,,0,0,0,,I'm sure that Brandon was just\Nplaying along to protect Stella.
+Dialogue: 0,0:02:27.65,0:02:29.49,Default,,0,0,0,,Come on, Stella!\NI'm getting a cramp.
+Dialogue: 0,0:02:29.57,0:02:32.17,Default,,0,0,0,,Can't we stop for just one second?
+Dialogue: 0,0:02:32.25,0:02:33.77,Default,,0,0,0,,Hey... you think she heard me?
+Dialogue: 0,0:02:33.85,0:02:36.49,Default,,0,0,0,,Let me handle this.
+Dialogue: 0,0:02:36.57,0:02:39.17,Default,,0,0,0,,Um...Stella...
+Dialogue: 0,0:02:39.25,0:02:43.25,Default,,0,0,0,,No! We're not stopping!\NNot even for one second!!
+Dialogue: 0,0:02:43.33,0:02:46.17,Default,,0,0,0,,Ohh...Well, Grandpa Farenheit\Nalways said:
+Dialogue: 0,0:02:46.25,0:02:49.73,Default,,0,0,0,,it's no use changing the oil\Nwhile the engine's running!
+Dialogue: 0,0:02:49.81,0:02:51.17,Default,,0,0,0,,Look, Stella.
+Dialogue: 0,0:02:51.25,0:02:53.29,Default,,0,0,0,,If you fall in the dark\Nand twist your ankle,
+Dialogue: 0,0:02:53.37,0:02:55.17,Default,,0,0,0,,I am not gonna carry you.
+Dialogue: 0,0:03:02.61,0:03:05.41,Default,,0,0,0,,Huh! In that case,\NI'll take the flashlight!
+Dialogue: 0,0:03:08.57,0:03:11.01,Default,,0,0,0,,Good luck, Amore!\NYou've got the crazy one!
+Dialogue: 0,0:03:11.09,0:03:12.09,Default,,0,0,0,,Hee hee hee.
+Dialogue: 0,0:03:12.17,0:03:14.13,Default,,0,0,0,,But it's love, can't you see?
+Dialogue: 0,0:03:23.69,0:03:26.69,Default,,0,0,0,,I hope that Stella\Nand the others get here soon.
+Dialogue: 0,0:03:30.73,0:03:32.93,Default,,0,0,0,,La la la, la la la luh la.
+Dialogue: 0,0:03:37.29,0:03:39.33,Default,,0,0,0,,Doo dooo dooo...
+Dialogue: 0,0:03:39.41,0:03:42.01,Default,,0,0,0,,Your highness, your fiancé is here.
+Dialogue: 0,0:03:42.09,0:03:45.37,Default,,0,0,0,,Ha. Good. Leave him with me!
+Dialogue: 0,0:03:45.45,0:03:46.93,Default,,0,0,0,,BRANDON GULPS
+Dialogue: 0,0:03:47.01,0:03:50.89,Default,,0,0,0,,I trust everything is laid out\Nperfectly for the wedding?
+Dialogue: 0,0:03:50.97,0:03:53.41,Default,,0,0,0,,We are doing everything\Nin our power, your Highness,
+Dialogue: 0,0:03:53.49,0:03:56.49,Default,,0,0,0,,uh, but there is a, uh a slight\Ndelay.
+Dialogue: 0,0:03:56.57,0:03:58.09,Default,,0,0,0,,Great!
+Dialogue: 0,0:03:58.17,0:04:01.13,Default,,0,0,0,,Perhaps I have not made myself clear!
+Dialogue: 0,0:04:01.21,0:04:03.85,Default,,0,0,0,,I expect perfection,\Nat the very least.
+Dialogue: 0,0:04:03.93,0:04:06.09,Default,,0,0,0,,I cannot begin to explain to you
+Dialogue: 0,0:04:06.17,0:04:09.97,Default,,0,0,0,,what will happen\Nif anything goes wrong!
+Dialogue: 0,0:04:10.05,0:04:11.49,Default,,0,0,0,,Yes, Ma'am!
+Dialogue: 0,0:04:16.13,0:04:17.77,Default,,0,0,0,,I'm so sorry, your Highness.
+Dialogue: 0,0:04:17.85,0:04:20.89,Default,,0,0,0,,It really is too bad our wedding\Nhas been delayed.
+Dialogue: 0,0:04:25.21,0:04:29.89,Default,,0,0,0,,- No! I didn't mean, uh. Ahh mph!\N- Kiss me. Kiss me!
+Dialogue: 0,0:04:29.97,0:04:33.53,Default,,0,0,0,,Why wait for the wedding? Kiss me.
+Dialogue: 0,0:04:33.61,0:04:35.85,Default,,0,0,0,,Mm. Uh... No.
+Dialogue: 0,0:04:51.25,0:04:53.85,Default,,0,0,0,,Look at these crystals!
+Dialogue: 0,0:04:53.93,0:04:56.41,Default,,0,0,0,,They're lighting up the whole cave!
+Dialogue: 0,0:04:58.29,0:05:00.85,Default,,0,0,0,,Hey! Check out this one!
+Dialogue: 0,0:05:00.93,0:05:02.61,Default,,0,0,0,,It's amazing!
+Dialogue: 0,0:05:02.69,0:05:04.13,Default,,0,0,0,,Hah!
+Dialogue: 0,0:05:07.05,0:05:08.49,Default,,0,0,0,,Look, there are more up ahead.
+Dialogue: 0,0:05:08.57,0:05:10.65,Default,,0,0,0,,These are\NDownload crystals for sure.
+Dialogue: 0,0:05:13.53,0:05:15.89,Default,,0,0,0,,We've got to be getting closer.
+Dialogue: 0,0:05:15.97,0:05:17.81,Default,,0,0,0,,What do you think, Layla?
+Dialogue: 0,0:05:17.89,0:05:19.65,Default,,0,0,0,,Weeee!
+Dialogue: 0,0:05:19.73,0:05:21.57,Default,,0,0,0,,Layla?!
+Dialogue: 0,0:05:21.65,0:05:23.09,Default,,0,0,0,,Stella's right.
+Dialogue: 0,0:05:23.17,0:05:25.53,Default,,0,0,0,,Let's keep going.
+Dialogue: 0,0:05:33.49,0:05:35.05,Default,,0,0,0,,Guys, this is it.
+Dialogue: 0,0:05:35.13,0:05:37.53,Default,,0,0,0,,This is Downland?
+Dialogue: 0,0:05:37.61,0:05:40.85,Default,,0,0,0,,That's funny. Last time I arrived\Non the other side of the town!
+Dialogue: 0,0:05:40.93,0:05:42.89,Default,,0,0,0,,Oh, well. At least, we're here.
+Dialogue: 0,0:05:42.97,0:05:44.85,Default,,0,0,0,,Huh! Yikes!
+Dialogue: 0,0:05:44.93,0:05:47.73,Default,,0,0,0,,- Watch out! Someone's coming.\N- Let's hide!
+Dialogue: 0,0:06:04.49,0:06:06.49,Default,,0,0,0,,What unhealthy looking skin!
+Dialogue: 0,0:06:06.57,0:06:09.25,Default,,0,0,0,,Ha! Phew!
+Dialogue: 0,0:06:09.33,0:06:11.77,Default,,0,0,0,,He's gone!\NAlright, let's go find Brandon.
+Dialogue: 0,0:06:11.85,0:06:13.53,Default,,0,0,0,,But stay out of sight!
+Dialogue: 0,0:06:19.13,0:06:20.73,Default,,0,0,0,,Mm...
+Dialogue: 0,0:06:22.69,0:06:24.25,Default,,0,0,0,,Come on!
+Dialogue: 0,0:06:28.73,0:06:30.41,Default,,0,0,0,,Get down!
+Dialogue: 0,0:06:30.49,0:06:31.57,Default,,0,0,0,,ALL GASP
+Dialogue: 0,0:06:37.21,0:06:38.89,Default,,0,0,0,,CAT MEOWS
+Dialogue: 0,0:06:44.93,0:06:47.45,Default,,0,0,0,,We'll never get by.\NWe need a distraction.
+Dialogue: 0,0:06:47.53,0:06:49.33,Default,,0,0,0,,Is this what you want?
+Dialogue: 0,0:06:56.61,0:06:58.37,Default,,0,0,0,,Ah! Oof.
+Dialogue: 0,0:06:59.61,0:07:01.01,Default,,0,0,0,,Stella!
+Dialogue: 0,0:07:01.09,0:07:03.21,Default,,0,0,0,,Hurry, everyone inside. Now!
+Dialogue: 0,0:07:04.77,0:07:06.41,Default,,0,0,0,,Come on!
+Dialogue: 0,0:07:24.29,0:07:27.05,Default,,0,0,0,,Not a sound. Mm!
+Dialogue: 0,0:07:28.81,0:07:30.21,Default,,0,0,0,,Stella, what's wrong?
+Dialogue: 0,0:07:30.29,0:07:32.65,Default,,0,0,0,,I'm starting to get those\Ndizzy spells again.
+Dialogue: 0,0:07:32.73,0:07:33.81,Default,,0,0,0,,Sssh!
+Dialogue: 0,0:07:51.85,0:07:53.57,Default,,0,0,0,,CAT MEOWS
+Dialogue: 0,0:07:56.29,0:07:59.13,Default,,0,0,0,,Whew! We're safe!
+Dialogue: 0,0:08:09.85,0:08:12.05,Default,,0,0,0,,Okay. The coast is clear!
+Dialogue: 0,0:08:17.13,0:08:20.89,Default,,0,0,0,,Work, work and work some more.\NThat's all we ever do!
+Dialogue: 0,0:08:20.97,0:08:23.17,Default,,0,0,0,,Nothing ever happens around here.
+Dialogue: 0,0:08:23.25,0:08:27.33,Default,,0,0,0,,Huh? Hey, look!\NThere go some flying pots!
+Dialogue: 0,0:08:27.41,0:08:30.85,Default,,0,0,0,,Pots and pans!\NThat's all you ever talk about.
+Dialogue: 0,0:08:30.93,0:08:34.37,Default,,0,0,0,,Hmph...\NI think those are your pots.
+Dialogue: 0,0:08:34.45,0:08:35.45,Default,,0,0,0,,Oh dear!
+Dialogue: 0,0:08:35.53,0:08:36.53,Default,,0,0,0,,After them!
+Dialogue: 0,0:08:36.61,0:08:37.97,Default,,0,0,0,,Thief!
+Dialogue: 0,0:08:39.09,0:08:41.05,Default,,0,0,0,,Thief!
+Dialogue: 0,0:08:41.13,0:08:45.33,Default,,0,0,0,,Someone is stealing my pots!
+Dialogue: 0,0:08:45.41,0:08:47.49,Default,,0,0,0,,Every pixie for herself!
+Dialogue: 0,0:08:47.57,0:08:49.33,Default,,0,0,0,,Get them!
+Dialogue: 0,0:08:49.41,0:08:51.01,Default,,0,0,0,,There they are!
+Dialogue: 0,0:08:51.09,0:08:52.33,Default,,0,0,0,,Where's Amore?
+Dialogue: 0,0:08:52.41,0:08:54.33,Default,,0,0,0,,I have no idea! I totally lost her.
+Dialogue: 0,0:08:54.41,0:08:56.17,Default,,0,0,0,,Maybe she's with Layla.
+Dialogue: 0,0:09:04.13,0:09:06.57,Default,,0,0,0,,Come on! Let's catch\Nup to the others!
+Dialogue: 0,0:09:06.65,0:09:09.65,Default,,0,0,0,,To freedom! Come on, let's move!
+Dialogue: 0,0:09:09.73,0:09:12.85,Default,,0,0,0,,Argh ah!
+Dialogue: 0,0:09:15.09,0:09:18.49,Default,,0,0,0,,Watch out! The road is blocked!
+Dialogue: 0,0:09:18.57,0:09:20.69,Default,,0,0,0,,Road? Hmph!
+Dialogue: 0,0:09:20.77,0:09:24.25,Default,,0,0,0,,Where we're gonna go,\Nwe don't need roads!
+Dialogue: 0,0:09:32.29,0:09:33.29,Default,,0,0,0,,There they are!
+Dialogue: 0,0:09:33.37,0:09:35.13,Default,,0,0,0,,The pixies.
+Dialogue: 0,0:09:45.57,0:09:47.01,Default,,0,0,0,,There you go.
+Dialogue: 0,0:09:47.09,0:09:49.81,Default,,0,0,0,,Hey, little guy!\NWhat happened to you?
+Dialogue: 0,0:09:56.09,0:09:58.17,Default,,0,0,0,,- Sky! Watch out!\N- Huh?
+Dialogue: 0,0:09:58.25,0:09:59.73,Default,,0,0,0,,Argh
+Dialogue: 0,0:09:59.81,0:10:01.41,Default,,0,0,0,,Mph!
+Dialogue: 0,0:10:02.53,0:10:03.97,Default,,0,0,0,,Hah!
+Dialogue: 0,0:10:04.05,0:10:08.89,Default,,0,0,0,,You're asking for it, you bully!\NI'll teach you a lesson! Wah!
+Dialogue: 0,0:10:08.97,0:10:13.77,Default,,0,0,0,,Huh Mm! Ooh Mm! Ooh! Mph! Ah !
+Dialogue: 0,0:10:17.29,0:10:19.73,Default,,0,0,0,,- Hold it right there!\N- Stop! Stay where you are!
+Dialogue: 0,0:10:19.81,0:10:22.01,Default,,0,0,0,,Bloom! There are more over here!
+Dialogue: 0,0:10:22.09,0:10:23.49,Default,,0,0,0,,Run!
+Dialogue: 0,0:10:26.09,0:10:28.81,Default,,0,0,0,,Faster! They're gaining on us!
+Dialogue: 0,0:10:42.93,0:10:44.41,Default,,0,0,0,,Oh!
+Dialogue: 0,0:10:46.05,0:10:47.45,Default,,0,0,0,,And who are you?!
+Dialogue: 0,0:10:47.53,0:10:49.97,Default,,0,0,0,,The saddest Trog, ever!
+Dialogue: 0,0:10:50.05,0:10:52.45,Default,,0,0,0,,Don't drink grapefruit juice\Non an empty stomach,
+Dialogue: 0,0:10:52.53,0:10:53.85,Default,,0,0,0,,you'll get acid reflux!
+Dialogue: 0,0:10:53.93,0:10:57.25,Default,,0,0,0,,My love! Baw ah ah ah. Burp!
+Dialogue: 0,0:10:59.85,0:11:03.61,Default,,0,0,0,,Love?! Well, love should be\Na happy thing. Not a sad one.
+Dialogue: 0,0:11:03.69,0:11:08.21,Default,,0,0,0,,It was even written in the crystals\Nthat we would be married. Boohoo!
+Dialogue: 0,0:11:08.29,0:11:10.41,Default,,0,0,0,,- Crystals?!\N- She doesn't love me.
+Dialogue: 0,0:11:10.49,0:11:12.01,Default,,0,0,0,,She...who?
+Dialogue: 0,0:11:13.49,0:11:15.77,Default,,0,0,0,,- She who?!\N- The PRINCESS!
+Dialogue: 0,0:11:15.85,0:11:18.85,Default,,0,0,0,,Oh. Hey! I've got just the\Nthing for you.
+Dialogue: 0,0:11:18.93,0:11:19.93,Default,,0,0,0,,Huh?!
+Dialogue: 0,0:11:25.93,0:11:27.49,Default,,0,0,0,,There you go!
+Dialogue: 0,0:11:29.09,0:11:30.85,Default,,0,0,0,,Doesn't it smell nice?
+Dialogue: 0,0:11:36.41,0:11:38.61,Default,,0,0,0,,The ceremony will start\Nany minute now.
+Dialogue: 0,0:11:38.69,0:11:41.01,Default,,0,0,0,,I guess the King didn't read\Nmy letter of appeal.
+Dialogue: 0,0:11:41.09,0:11:42.85,Default,,0,0,0,,One hundred seven!
+Dialogue: 0,0:11:42.93,0:11:44.57,Default,,0,0,0,,Hundred seven!
+Dialogue: 0,0:11:44.65,0:11:46.45,Default,,0,0,0,,Aren't you cute?!
+Dialogue: 0,0:11:46.53,0:11:49.69,Default,,0,0,0,,You wouldn't be so chipper if you\Nknew what I was about to go through.
+Dialogue: 0,0:11:49.77,0:11:50.89,Default,,0,0,0,,One hundred seven!
+Dialogue: 0,0:11:50.97,0:11:52.25,Default,,0,0,0,,I didn't get a lawyer.
+Dialogue: 0,0:11:52.33,0:11:54.33,Default,,0,0,0,,Didn't even get a blood test!
+Dialogue: 0,0:11:54.41,0:11:56.73,Default,,0,0,0,,I can't be sentenced\Nto marriage like this!
+Dialogue: 0,0:11:56.81,0:11:58.69,Default,,0,0,0,,But you don't understand that,\Ndo ya?
+Dialogue: 0,0:11:58.77,0:11:59.97,Default,,0,0,0,,One hundred seven!
+Dialogue: 0,0:12:00.05,0:12:01.77,Default,,0,0,0,,I've gotta find a way\Nto escape from here
+Dialogue: 0,0:12:01.85,0:12:04.45,Default,,0,0,0,,but the place\Nis swarming with guards!
+Dialogue: 0,0:12:04.53,0:12:05.97,Default,,0,0,0,,Hundred!
+Dialogue: 0,0:12:08.61,0:12:10.97,Default,,0,0,0,,Mister Brandon,\NI bring you good news!
+Dialogue: 0,0:12:11.05,0:12:12.93,Default,,0,0,0,,Oh great!\NThey must've read my letter!
+Dialogue: 0,0:12:13.01,0:12:15.85,Default,,0,0,0,,You will be led to the alter\Nby Queen Foeda!
+Dialogue: 0,0:12:15.93,0:12:17.89,Default,,0,0,0,,Presenting her Highness.
+Dialogue: 0,0:12:27.57,0:12:30.05,Default,,0,0,0,,Oh! My daughter was right!\NI like you!!
+Dialogue: 0,0:12:30.13,0:12:31.13,Default,,0,0,0,,You're not a Trog
+Dialogue: 0,0:12:31.21,0:12:33.05,Default,,0,0,0,,but you're a very good looking\Nson-in-law!
+Dialogue: 0,0:12:33.13,0:12:34.25,Default,,0,0,0,,Ah.. Ahah!
+Dialogue: 0,0:12:34.33,0:12:36.77,Default,,0,0,0,,So ready for the one\Nhundred and seven steps?!
+Dialogue: 0,0:12:36.85,0:12:38.57,Default,,0,0,0,,Uh, one hundred and what?
+Dialogue: 0,0:12:38.65,0:12:39.65,Default,,0,0,0,,Seven.
+Dialogue: 0,0:12:40.77,0:12:42.25,Default,,0,0,0,,After you leave this room,
+Dialogue: 0,0:12:42.33,0:12:44.49,Default,,0,0,0,,there are one hundred\Nand seven steps to the alter;
+Dialogue: 0,0:12:44.57,0:12:46.57,Default,,0,0,0,,one for each of the qualities\Nof a good husband.
+Dialogue: 0,0:12:46.65,0:12:48.45,Default,,0,0,0,,- Huh?! Gulp!\N- Well? Why so glum?!
+Dialogue: 0,0:12:48.53,0:12:51.37,Default,,0,0,0,,Cheer up! After all...\Nmarriage is forever!
+Dialogue: 0,0:12:51.45,0:12:52.61,Default,,0,0,0,,Get it in gear, honey!
+Dialogue: 0,0:12:52.69,0:12:53.69,Default,,0,0,0,,B-but I...
+Dialogue: 0,0:12:53.77,0:12:55.05,Default,,0,0,0,,One hundred seven!
+Dialogue: 0,0:12:58.97,0:13:00.77,Default,,0,0,0,,Ready to start counting?
+Dialogue: 0,0:13:00.85,0:13:02.33,Default,,0,0,0,,This can't be happening!
+Dialogue: 0,0:13:05.29,0:13:06.53,Default,,0,0,0,,Where are we going?
+Dialogue: 0,0:13:06.61,0:13:07.81,Default,,0,0,0,,Don't wanna see her.
+Dialogue: 0,0:13:07.89,0:13:10.29,Default,,0,0,0,,I wasn't even invited\Nto the wedding.
+Dialogue: 0,0:13:10.37,0:13:11.65,Default,,0,0,0,,W-wait up! Wait...
+Dialogue: 0,0:13:11.73,0:13:13.17,Default,,0,0,0,,Sssh! Quiet.
+Dialogue: 0,0:13:13.25,0:13:15.09,Default,,0,0,0,,Over here. Look!
+Dialogue: 0,0:13:15.17,0:13:16.17,Default,,0,0,0,,Hmmm?!
+Dialogue: 0,0:13:17.41,0:13:20.01,Default,,0,0,0,,Do you think the Princess\Nwill like her bouquet?
+Dialogue: 0,0:13:20.09,0:13:22.17,Default,,0,0,0,,There's not a stem out of place.
+Dialogue: 0,0:13:22.25,0:13:24.29,Default,,0,0,0,,Hmm...
+Dialogue: 0,0:13:24.37,0:13:29.01,Default,,0,0,0,,Seven, eight, nine, ten, eleven,\Ntwelve, thirteen, fourteen. Huh?
+Dialogue: 0,0:13:29.09,0:13:32.01,Default,,0,0,0,,Please, let me out! Help!
+Dialogue: 0,0:13:32.09,0:13:33.97,Default,,0,0,0,,Is anybody there?!
+Dialogue: 0,0:13:34.05,0:13:35.77,Default,,0,0,0,,Seventeen, eighteen...
+Dialogue: 0,0:13:35.85,0:13:39.01,Default,,0,0,0,,Please! Is anybody there?\NHelp! Please!
+Dialogue: 0,0:13:39.09,0:13:40.33,Default,,0,0,0,,Their turn is coming.
+Dialogue: 0,0:13:40.41,0:13:42.65,Default,,0,0,0,,They are to\Nbe married to ladies of the court.
+Dialogue: 0,0:13:42.73,0:13:44.25,Default,,0,0,0,,Hahahah!
+Dialogue: 0,0:13:44.33,0:13:45.81,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:13:49.77,0:13:54.53,Default,,0,0,0,,Ladies and gentlemen,\NPrincess Amentia and King Enervus.
+Dialogue: 0,0:14:10.85,0:14:14.05,Default,,0,0,0,,This is it. I'm doomed!\NI'll never see the sun again.
+Dialogue: 0,0:14:37.01,0:14:38.85,Default,,0,0,0,,Keep moving!
+Dialogue: 0,0:15:12.61,0:15:14.01,Default,,0,0,0,,Oh!
+Dialogue: 0,0:15:17.41,0:15:19.65,Default,,0,0,0,,The groom has fainted!
+Dialogue: 0,0:15:22.53,0:15:24.65,Default,,0,0,0,,Why don't we just fight them off?
+Dialogue: 0,0:15:24.73,0:15:27.33,Default,,0,0,0,,No time, Brandon's about to\Nget married! Keep running!
+Dialogue: 0,0:15:27.41,0:15:28.69,Default,,0,0,0,,Uplanders are too fast!
+Dialogue: 0,0:15:28.77,0:15:29.77,Default,,0,0,0,,Quick, call Teredo!
+Dialogue: 0,0:15:29.85,0:15:31.45,Default,,0,0,0,,He should be nearby.
+Dialogue: 0,0:15:33.49,0:15:35.21,Default,,0,0,0,,Huh? What was that?
+Dialogue: 0,0:15:35.29,0:15:36.45,Default,,0,0,0,,Run!
+Dialogue: 0,0:15:43.37,0:15:44.89,Default,,0,0,0,,Woah!
+Dialogue: 0,0:15:49.57,0:15:50.69,Default,,0,0,0,,Dearly beloved,
+Dialogue: 0,0:15:50.77,0:15:53.61,Default,,0,0,0,,the moment\Nhas come to bless this union.
+Dialogue: 0,0:15:56.81,0:15:58.37,Default,,0,0,0,,There are too many guards.
+Dialogue: 0,0:15:58.45,0:16:00.17,Default,,0,0,0,,I'll never be able to escape.
+Dialogue: 0,0:16:01.45,0:16:03.25,Default,,0,0,0,,If anyone opposes this marriage,
+Dialogue: 0,0:16:03.33,0:16:06.93,Default,,0,0,0,,please address King Enervus.
+Dialogue: 0,0:16:07.01,0:16:09.73,Default,,0,0,0,,The groom has weighed\Nthe one hundred and seven virtues.
+Dialogue: 0,0:16:09.81,0:16:12.93,Default,,0,0,0,,It is now time for the sacred gifts\Nto be offered to the bride.
+Dialogue: 0,0:16:13.01,0:16:14.41,Default,,0,0,0,,Where are you guys?!
+Dialogue: 0,0:16:14.49,0:16:15.49,Default,,0,0,0,,Y-yyyyess!
+Dialogue: 0,0:16:15.57,0:16:17.45,Default,,0,0,0,,Some enthusiasm is expected,
+Dialogue: 0,0:16:17.53,0:16:19.53,Default,,0,0,0,,but don't forget your manners,\Nyoung man.
+Dialogue: 0,0:16:19.61,0:16:22.13,Default,,0,0,0,,That explosion was no accident.\NThey're here! Huh!?
+Dialogue: 0,0:16:22.21,0:16:24.25,Default,,0,0,0,,The groom has clearly\Nexpressed his consent.
+Dialogue: 0,0:16:24.33,0:16:25.33,Default,,0,0,0,,But I... I...
+Dialogue: 0,0:16:25.41,0:16:28.85,Default,,0,0,0,,And now, we will hear\Nfrom the Princess.
+Dialogue: 0,0:16:28.93,0:16:32.09,Default,,0,0,0,,Amentia, do you take\Nsquire Brandon as your husband?
+Dialogue: 0,0:16:32.17,0:16:33.17,Default,,0,0,0,,Yes...I do.
+Dialogue: 0,0:16:33.25,0:16:34.93,Default,,0,0,0,,Hurry up, you guys!
+Dialogue: 0,0:16:43.77,0:16:46.53,Default,,0,0,0,,Now, the two sacred gifts\Nfor Princess Amentia:
+Dialogue: 0,0:16:46.61,0:16:50.09,Default,,0,0,0,,the flowers of fertility\Nand the wedding ring.
+Dialogue: 0,0:16:51.45,0:16:53.09,Default,,0,0,0,,Where are they?!
+Dialogue: 0,0:16:53.17,0:16:54.49,Default,,0,0,0,,Oh...
+Dialogue: 0,0:16:54.57,0:16:55.97,Default,,0,0,0,,There they are!
+Dialogue: 0,0:17:00.57,0:17:02.53,Default,,0,0,0,,Oh. Oh no!
+Dialogue: 0,0:17:02.61,0:17:04.01,Default,,0,0,0,,Let us go.
+Dialogue: 0,0:17:08.81,0:17:09.81,Default,,0,0,0,,Brandon!
+Dialogue: 0,0:17:09.89,0:17:11.77,Default,,0,0,0,,Stella!
+Dialogue: 0,0:17:11.85,0:17:12.93,Default,,0,0,0,,What's going on here?
+Dialogue: 0,0:17:13.01,0:17:14.93,Default,,0,0,0,,They are just some prisoners,\Nyour Majesty.
+Dialogue: 0,0:17:15.01,0:17:16.61,Default,,0,0,0,,Oh, Stella!
+Dialogue: 0,0:17:16.69,0:17:19.57,Default,,0,0,0,,Come on, think of something!\NWe have to stop this wedding!
+Dialogue: 0,0:17:20.69,0:17:23.17,Default,,0,0,0,,Well, take them to a cell.\NPut them with the others.
+Dialogue: 0,0:17:23.25,0:17:24.81,Default,,0,0,0,,No! They're ...my relatives.
+Dialogue: 0,0:17:24.89,0:17:25.89,Default,,0,0,0,,Oh, really?!
+Dialogue: 0,0:17:25.97,0:17:27.45,Default,,0,0,0,,In that case, they can watch.
+Dialogue: 0,0:17:27.53,0:17:28.93,Default,,0,0,0,,But we'll keep an eye on them.
+Dialogue: 0,0:17:29.01,0:17:30.89,Default,,0,0,0,,One can never trust in-laws.
+Dialogue: 0,0:17:30.97,0:17:34.69,Default,,0,0,0,,Oof! All this commotion for nothing.\NProceed.
+Dialogue: 0,0:17:34.77,0:17:36.17,Default,,0,0,0,,Agh!
+Dialogue: 0,0:17:37.81,0:17:40.57,Default,,0,0,0,,Brandon. No!
+Dialogue: 0,0:17:40.65,0:17:44.89,Default,,0,0,0,,These rings represent the seal\Nof love between bride and groom.
+Dialogue: 0,0:17:47.49,0:17:48.49,Default,,0,0,0,,Brandon!
+Dialogue: 0,0:17:48.57,0:17:50.41,Default,,0,0,0,,But, first, the fertility blessing.
+Dialogue: 0,0:17:50.49,0:17:52.65,Default,,0,0,0,,You can't leave me like this.
+Dialogue: 0,0:17:53.89,0:17:55.97,Default,,0,0,0,,Stella, please. Please forgive me.
+Dialogue: 0,0:17:56.05,0:17:58.93,Default,,0,0,0,,With this gift may you be blessed\Nwith many children.
+Dialogue: 0,0:17:59.01,0:18:01.25,Default,,0,0,0,,Yeeh...
+Dialogue: 0,0:18:01.33,0:18:02.77,Default,,0,0,0,,They're perfect!
+Dialogue: 0,0:18:07.61,0:18:10.61,Default,,0,0,0,,Mmm. Gorgeous!\NI bet they smell devine.
+Dialogue: 0,0:18:10.69,0:18:13.93,Default,,0,0,0,,Hey guys! Those pink flowers\Nlook very familiar.
+Dialogue: 0,0:18:15.45,0:18:17.01,Default,,0,0,0,,Oh my!
+Dialogue: 0,0:18:18.61,0:18:20.37,Default,,0,0,0,,Y-your Highness, Princess.
+Dialogue: 0,0:18:20.45,0:18:22.25,Default,,0,0,0,,Wh...what's wrong?
+Dialogue: 0,0:18:22.33,0:18:25.65,Default,,0,0,0,,It's as if the love in my heart\Nmultiplied a million times!
+Dialogue: 0,0:18:25.73,0:18:27.73,Default,,0,0,0,,It's overwhelming.
+Dialogue: 0,0:18:27.81,0:18:29.69,Default,,0,0,0,,My love, where's my love?
+Dialogue: 0,0:18:29.77,0:18:32.61,Default,,0,0,0,,What's wrong with you girl?!\NIs this a joke?
+Dialogue: 0,0:18:32.69,0:18:34.29,Default,,0,0,0,,Your fiancé's right there!
+Dialogue: 0,0:18:34.37,0:18:35.37,Default,,0,0,0,,Who, him?!
+Dialogue: 0,0:18:35.45,0:18:36.85,Default,,0,0,0,,Hmph! Why, just look at him!
+Dialogue: 0,0:18:36.93,0:18:38.81,Default,,0,0,0,,How could I ever love\Nsuch an ugly creature?
+Dialogue: 0,0:18:38.89,0:18:41.77,Default,,0,0,0,,Come on! Don't be shy!\NShe's got to see you right now!
+Dialogue: 0,0:18:41.85,0:18:44.29,Default,,0,0,0,,My husband! Where's my husband?
+Dialogue: 0,0:18:44.37,0:18:46.21,Default,,0,0,0,,There he is.
+Dialogue: 0,0:18:46.29,0:18:47.33,Default,,0,0,0,,Aww!
+Dialogue: 0,0:18:47.41,0:18:50.49,Default,,0,0,0,,- Princess! Princess!\N- Sponsus! My love!
+Dialogue: 0,0:18:50.57,0:18:53.77,Default,,0,0,0,,Oh, no! No, no, no, no, noo! Ah!
+Dialogue: 0,0:18:53.85,0:18:54.85,Default,,0,0,0,,Darling!
+Dialogue: 0,0:18:54.93,0:18:57.61,Default,,0,0,0,,- Here I am!\N- Princess! Princess!
+Dialogue: 0,0:18:57.69,0:18:59.33,Default,,0,0,0,,Yes, yes, yes! Love prevails!
+Dialogue: 0,0:18:59.41,0:19:01.61,Default,,0,0,0,,Sponsus!
+Dialogue: 0,0:19:01.69,0:19:03.97,Default,,0,0,0,,Amentia!
+Dialogue: 0,0:19:06.81,0:19:09.69,Default,,0,0,0,,I love this Trog!
+Dialogue: 0,0:19:09.77,0:19:11.21,Default,,0,0,0,,Huh?!
+Dialogue: 0,0:19:11.29,0:19:12.85,Default,,0,0,0,,Well, well.
+Dialogue: 0,0:19:12.93,0:19:15.41,Default,,0,0,0,,This is a marriage ceremony,\Nnot a sporting event.
+Dialogue: 0,0:19:15.49,0:19:18.53,Default,,0,0,0,,Hey, lighten up!\NHaven't you ever been in love?
+Dialogue: 0,0:19:19.57,0:19:22.97,Default,,0,0,0,,SPONSUS CHUCKLES
+Dialogue: 0,0:19:24.45,0:19:26.37,Default,,0,0,0,,Hey, Brandon! You look great!
+Dialogue: 0,0:19:26.45,0:19:28.41,Default,,0,0,0,,You were born\Nto wear a wedding suit!
+Dialogue: 0,0:19:28.49,0:19:29.49,Default,,0,0,0,,Don't ever say that.
+Dialogue: 0,0:19:29.57,0:19:31.33,Default,,0,0,0,,Not even as a joke!
+Dialogue: 0,0:19:31.41,0:19:34.49,Default,,0,0,0,,Wha, hey?! And who are you?
+Dialogue: 0,0:19:34.57,0:19:37.17,Default,,0,0,0,,I'm Amore, the pixie of love!
+Dialogue: 0,0:20:04.45,0:20:06.41,Default,,0,0,0,,All's well that ends well.
+Dialogue: 0,0:20:07.53,0:20:09.73,Default,,0,0,0,,All thanks to you, Amore.
+Dialogue: 0,0:20:09.81,0:20:12.29,Default,,0,0,0,,Hey, Brandon!\NWhat's with the bottles of juice?
+Dialogue: 0,0:20:12.37,0:20:13.77,Default,,0,0,0,,A gift from Sponsus.
+Dialogue: 0,0:20:13.85,0:20:16.01,Default,,0,0,0,,He felt pretty bad\Nabout stealing my bride.
+Dialogue: 0,0:20:17.85,0:20:19.57,Default,,0,0,0,,This is the best juice in Downland.
+Dialogue: 0,0:20:19.65,0:20:20.65,Default,,0,0,0,,Take it.
+Dialogue: 0,0:20:21.65,0:20:22.89,Default,,0,0,0,,- Take it.\N- And, uh...
+Dialogue: 0,0:20:22.97,0:20:24.81,Default,,0,0,0,,No hard feelings, my friend.
+Dialogue: 0,0:20:27.13,0:20:28.77,Default,,0,0,0,,I feel sorry for him!
+Dialogue: 0,0:20:28.85,0:20:31.93,Default,,0,0,0,,He'll never survive in the clutches\Nof that monster.
+Dialogue: 0,0:20:44.61,0:20:46.57,Default,,0,0,0,,Mm...
+Dialogue: 0,0:20:47.69,0:20:49.57,Default,,0,0,0,,This is paradise...
+Dialogue: 0,0:20:50.61,0:20:53.69,Default,,0,0,0,,In our next episode of Winx Club:
+Dialogue: 0,0:20:53.77,0:20:57.33,Default,,0,0,0,,Bloom and the others return\Nto Alfea with the Pixies,
+Dialogue: 0,0:20:57.41,0:21:00.21,Default,,0,0,0,,but there is a dangerous threat\Nwaiting for them
+Dialogue: 0,0:21:00.29,0:21:02.85,Default,,0,0,0,,and another surprise.
+Dialogue: 0,0:21:02.93,0:21:06.33,Default,,0,0,0,,A dashing new teacher\Nhas joined the school.
